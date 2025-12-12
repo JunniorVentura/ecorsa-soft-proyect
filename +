@@ -1,0 +1,5 @@
+Fix: IDs únicos por empresa para evitar cruces
+#
+# Write a message for tag:
+#   fix-incidencia-06-id-cruzados
+# Lines starting with '#' will be ignored.
